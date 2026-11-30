@@ -5,11 +5,21 @@
     "version": "1.0.0",
     "orientation": "portrait",
     "userInterfaceStyle": "light",
-    "platforms": ["android", "ios", "web"],
+    "platforms": [
+      "android",
+      "ios",
+      "web"
+    ],
     "android": {
       "package": "com.coletafacilbv.app",
       "versionCode": 1,
       "allowBackup": false
-    }
+    },
+    "extra": {
+      "eas": {
+        "projectId": "0618bcfe-aaa3-4030-bfd7-e3e5872a0895"
+      }
+    },
+    "owner": "ed_schz"
   }
 }

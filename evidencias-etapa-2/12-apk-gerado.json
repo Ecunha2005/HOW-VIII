@@ -1,0 +1,16 @@
+{
+  "id": "40eb3ce5-580d-4056-a127-ad92fbfd9bd1",
+  "status": "FINISHED",
+  "platform": "ANDROID",
+  "buildProfile": "preview",
+  "appIdentifier": "com.coletafacilbv.app",
+  "appVersion": "1.0.0",
+  "appBuildVersion": "1",
+  "gitCommitHash": "a077a3da3598b45f0bc4debe9c4441881dd653b2",
+  "createdAt": "2026-11-30T22:53:51.54Z",
+  "completedAt": "2026-11-30T23:01:52.16Z",
+  "artifacts": {
+    "buildUrl": "https://expo.dev/artifacts/eas/BrAbsSUf9BTTH0HVRD6mCd0-eJ21fpyju5LDTPQelCA.apk",
+    "applicationArchiveUrl": "https://expo.dev/artifacts/eas/BrAbsSUf9BTTH0HVRD6mCd0-eJ21fpyju5LDTPQelCA.apk"
+  }
+}

@@ -36,7 +36,7 @@ O código anterior, o teste usado, o código corrigido e o diff estão nos arqui
 
 A checagem final de dependências passou (`06-dependencias-finais.txt`). A exportação Android também passou (`09-exportacao-android-final.txt`). Ela gerou o pacote JavaScript/Hermes; **isso não é um APK e não equivale a testar no Android**.
 
-O APK **não foi gerado** nesta execução. O EAS CLI 27.11.0 retornou `Not logged in` e a tentativa de build foi bloqueada por ausência de conta Expo autenticada. Consulte `10-eas-conta.txt` e `11-tentativa-apk.txt`. Não existe um link de download de APK desta etapa.
+Na primeira tentativa, o APK **não foi gerado**. O EAS CLI 27.11.0 retornou `Not logged in` e a tentativa de build foi bloqueada por ausência de conta Expo autenticada. Consulte `10-eas-conta.txt` e `11-tentativa-apk.txt`. Não existe um link de download de APK desta etapa.
 
 Para concluir, na pasta do projeto:
 
@@ -59,3 +59,11 @@ Como seu celular é iPhone, será necessário um Android emprestado ou um emulad
 Não foram obtidos prints novos: a ferramenta de controle do navegador falhou duas vezes com `computer-use request timed out: service_info`. Nenhuma captura ou validação visual desta etapa foi inventada. A prévia local foi iniciada na porta 8083 para uma futura conferência, separada do cadastro existente na porta 8082.
 
 Os arquivos `01-*` a `11-*` registram testes, TDD, compatibilidade, exportações e bloqueio do APK. Os logs de tentativas anteriores foram mantidos para mostrar o processo real. O relatório acadêmico não foi modificado.
+
+## Atualização: APK gerado em 30/11/2026
+
+O login foi concluído e o EAS terminou com status FINISHED. O projeto foi vinculado à conta `ed_schz`. O APK 1.0.0 foi baixado e sua assinatura Android v2 validada com o verificador oficial Google apksig 8.12.0. Os registros estão em `12-apk-gerado.json` e `12-validacao-apk.txt`. Os registros anteriores de autenticação permanecem como histórico da primeira tentativa.
+
+[Baixar APK instalável](https://expo.dev/artifacts/eas/BrAbsSUf9BTTH0HVRD6mCd0-eJ21fpyju5LDTPQelCA.apk).
+
+No tablet Android, baixe o APK, abra o arquivo e permita a instalação dessa origem quando solicitado. Depois confira cadastro, consulta, edição e persistência em modo avião. A instalação no tablet ainda depende do usuário; não foi realizada nesta execução.

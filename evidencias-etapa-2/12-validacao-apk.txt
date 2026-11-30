@@ -1,0 +1,14 @@
+APK gerado pelo EAS em 30/11/2026.
+Build: 40eb3ce5-580d-4056-a127-ad92fbfd9bd1
+Perfil: preview, distribuição interna, Android APK.
+Arquivo: Coleta-Facil-BV.apk
+Tamanho: 67500206 bytes
+SHA256: 328715FEDE6204B143579E7DBBD798B4853512722D8F38B403C01AEB45DF229B
+Verificação de assinatura: Google apksig 8.12.0, ApkVerifier.
+Assinatura válida: true
+Esquema v2: true
+Esquema v3: false
+O jarsigner do Java não reconhece a assinatura APK v2; sua mensagem de JAR sem assinatura não é o resultado da verificação Android. A validação Android acima passou.
+Não houve instalação em celular, tablet ou emulador.
+Download: https://expo.dev/artifacts/eas/BrAbsSUf9BTTH0HVRD6mCd0-eJ21fpyju5LDTPQelCA.apk
+Build: https://expo.dev/accounts/ed_schz/projects/coleta-facil-bv/builds/40eb3ce5-580d-4056-a127-ad92fbfd9bd1
