@@ -1,0 +1,15 @@
+Início (UTC): 2026-11-30T22:08:11.744Z
+Comando: node node_modules/expo/bin/cli install --check
+
+The following packages should be updated for best compatibility with the installed expo version:
+  @expo/metro-runtime@58.0.15 - expected version: ~58.0.17
+  expo@58.0.19 - expected version: ~58.1.0
+  react-native@0.88.0 - expected version: 0.88.1
+  react-native-safe-area-context@5.10.1 - expected version: ~5.11.1
+  jest-expo@58.0.12 - expected version: ~58.0.16
+Your project may not work correctly until you install the expected versions of the packages.
+Found outdated dependencies
+
+
+Fim (UTC): 2026-11-30T22:08:13.775Z
+Código de saída: 1

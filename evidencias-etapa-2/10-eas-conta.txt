@@ -1,0 +1,8 @@
+Início (UTC): 2026-11-30T22:14:28.296Z
+Comando: node ../../work/npm-cache/_npx/e25a38a8cc65d08e/node_modules/eas-cli/bin/run whoami
+Not logged in
+
+
+
+Fim (UTC): 2026-11-30T22:14:31.540Z
+Código de saída: 1

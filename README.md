@@ -21,6 +21,8 @@ No Windows, também é possível abrir pelo arquivo `ABRIR-NO-PC.cmd`. Para usar
 npm test
 ```
 
+Os testes incluem cadastro, edição e reabertura da tela. Resultados e ciclo de TDD estão em [evidencias-etapa-2](evidencias-etapa-2/RESUMO_ETAPA_2.md).
+
 ## APK Android
 
 Com uma conta Expo:

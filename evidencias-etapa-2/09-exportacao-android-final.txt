@@ -1,0 +1,22 @@
+Início (UTC): 2026-11-30T22:13:00.669Z
+Comando: node node_modules/expo/bin/cli export --platform android --output-dir ../../work/android-etapa-2-final --max-workers 2
+Starting Metro Bundler
+
+| (node:13092) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+| (Use `node --trace-warnings ...` to show where the warning was created)
+| (node:13092) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+| (Use `node --trace-warnings ...` to show where the warning was created)
+Android Bundled 20798ms index.js (608 modules)
+
+› android bundles (1):
+_expo/static/js/android/index-c920f73d2b154c9a9c446eb85681e14d.hbc (1.5MB)
+
+› Files (1):
+metadata.json (150B)
+
+Exported: ../../work/android-etapa-2-final
+
+
+
+Fim (UTC): 2026-11-30T22:13:30.632Z
+Código de saída: 0

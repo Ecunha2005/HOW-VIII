@@ -1,0 +1,10 @@
+Início (UTC): 2026-11-30T22:14:31.597Z
+Comando: node ../../work/npm-cache/_npx/e25a38a8cc65d08e/node_modules/eas-cli/bin/run build --platform android --profile preview --non-interactive --no-wait
+An Expo user account is required to proceed.
+
+Either log in with eas login or set the EXPO_TOKEN environment variable if you're using EAS CLI on CI (Learn more: https://docs.expo.dev/accounts/programmatic-access/)
+    Error: build command failed.
+
+
+Fim (UTC): 2026-11-30T22:14:35.322Z
+Código de saída: 1

@@ -31,6 +31,29 @@ test('informa falha ao carregar', async () => {
   await expect(carregarColetas()).rejects.toThrow('Falha de leitura');
 });
 
+test('rejeita cadastro local com lista de dias inválida', async () => {
+  await AsyncStorage.setItem('coleta-facil-bv:dias', JSON.stringify({ comum: null, reciclavel: [] }));
+  await expect(carregarColetas()).rejects.toThrow('Dias de coleta inválidos');
+});
+
+test.each([
+  null,
+  {},
+  { comum: [7], reciclavel: [] },
+  { comum: [-1], reciclavel: [] },
+  { comum: [1.5], reciclavel: [] },
+  { comum: [], reciclavel: ['2'] },
+])('rejeita formato ou número de dia inválido: %j', async (coletas) => {
+  await AsyncStorage.setItem('coleta-facil-bv:dias', JSON.stringify(coletas));
+  await expect(carregarColetas()).rejects.toThrow('Dias de coleta inválidos');
+});
+
+test('informa erro de JSON sem apagar os dados armazenados', async () => {
+  await AsyncStorage.setItem('coleta-facil-bv:dias', '{incompleto');
+  await expect(carregarColetas()).rejects.toThrow();
+  expect(await AsyncStorage.getItem('coleta-facil-bv:dias')).toBe('{incompleto');
+});
+
 test('uma falha de gravação mantém os dados anteriores', async () => {
   const anteriores = { comum: [1], reciclavel: [2] };
   await salvarColetas(anteriores);

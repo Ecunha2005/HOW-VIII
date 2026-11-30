@@ -1,0 +1,13 @@
+Início (UTC): 2026-11-30T22:13:00.454Z
+Comando: node node_modules/jest/bin/jest.js --runInBand --verbose --json --outputFile=evidencias-etapa-2/05-testes-finais.json
+
+Test Suites: 3 passed, 3 total
+Tests:       28 passed, 28 total
+Snapshots:   0 total
+Time:        14.163 s
+Ran all test suites.
+Test results written to: evidencias-etapa-2\05-testes-finais.json
+
+
+Fim (UTC): 2026-11-30T22:13:19.324Z
+Código de saída: 0

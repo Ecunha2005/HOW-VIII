@@ -1,0 +1,8 @@
+Início (UTC): 2026-11-30T22:13:02.774Z
+Comando: node node_modules/expo/bin/cli install --check
+Dependencies are up to date
+
+
+
+Fim (UTC): 2026-11-30T22:13:04.737Z
+Código de saída: 0

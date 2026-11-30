@@ -1,0 +1,57 @@
+Início (UTC): 2026-11-30T22:07:39.896Z
+Comando: node node_modules/jest/bin/jest.js --runInBand --runTestsByPath __tests__/App.integracao.test.js --verbose --json --outputFile=evidencias-etapa-2/04-integracao-primeira-execucao.json
+
+FAIL __tests__/App.integracao.test.js (10.451 s)
+  ● cadastra pela tela e carrega os mesmos dias ao reabrir
+
+    thrown: "Exceeded timeout of 5000 ms for a test.
+    Add a timeout value to this test to increase the timeout, if this is a long-running test. See https://jestjs.io/docs/api#testname-fn-timeout."
+
+      at _getError (node_modules/jest-circus/build/jestAdapterInit.js:1985:12)
+          at Array.map (<anonymous>)
+
+    Cause:
+        thrown: "Exceeded timeout of 5000 ms for a test.
+        Add a timeout value to this test to increase the timeout, if this is a long-running test. See https://jestjs.io/docs/api#testname-fn-timeout."
+
+          24 | });
+          25 |
+        > 26 | test('cadastra pela tela e carrega os mesmos dias ao reabrir', async () => {
+             | ^
+          27 |   await render(<App />);
+          28 |   await fireEvent.press(await screen.findByRole('button', { name: 'Cadastrar dias' }));
+          29 |   await fireEvent.press(screen.getByRole('checkbox', { name: 'Lixo comum: Segunda-feira' }));
+
+          at Object.test (__tests__/App.integracao.test.js:26:1)
+
+  ● falha ao salvar mantém o rascunho e permite tentar novamente
+
+    expect(instance).toHaveTextContent()
+
+    Expected instance to have text content:
+      Não foi possível salvar
+    Received:
+      Não foi possível salvar. Tente novamente. Seus dias anteriores foram mantidos.
+
+      91 |   await fireEvent.press(screen.getByRole('button', { name: 'Salvar dias' }));
+      92 |
+    > 93 |   expect(await screen.findByRole('alert')).toHaveTextContent('Não foi possível salvar');
+         |                                            ^
+      94 |   expect(screen.getByRole('checkbox', { name: 'Reciclável: Terça-feira' })).toBeChecked();
+      95 |   expect(await carregarColetas()).toEqual({ comum: [1], reciclavel: [] });
+      96 |
+
+      at Object.toHaveTextContent (__tests__/App.integracao.test.js:93:44)
+      at asyncGeneratorStep (node_modules/@babel/runtime/helpers/asyncToGenerator.js:3:17)
+      at _next (node_modules/@babel/runtime/helpers/asyncToGenerator.js:17:9)
+
+Test Suites: 1 failed, 1 total
+Tests:       2 failed, 4 passed, 6 total
+Snapshots:   0 total
+Time:        10.851 s
+Ran all test suites within paths "__tests__/App.integracao.test.js".
+Test results written to: evidencias-etapa-2\04-integracao-primeira-execucao.json
+
+
+Fim (UTC): 2026-11-30T22:07:51.746Z
+Código de saída: 1

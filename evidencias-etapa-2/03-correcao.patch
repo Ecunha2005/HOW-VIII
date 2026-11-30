@@ -1,0 +1,22 @@
+diff --git a/armazenamento.js b/armazenamento.js
+index 49f185b..8c638fe 100644
+--- a/armazenamento.js
++++ b/armazenamento.js
+@@ -4,7 +4,16 @@ const chave = 'coleta-facil-bv:dias';
+ 
+ export async function carregarColetas() {
+   const dados = await AsyncStorage.getItem(chave);
+-  return dados ? JSON.parse(dados) : { comum: [], reciclavel: [] };
++  if (dados === null) return { comum: [], reciclavel: [] };
++
++  const coletas = JSON.parse(dados);
++  const listas = [coletas?.comum, coletas?.reciclavel];
++  const valido = listas.every((dias) =>
++    Array.isArray(dias) && dias.every((dia) => Number.isInteger(dia) && dia >= 0 && dia <= 6)
++  );
++  if (!valido) throw new Error('Dias de coleta inválidos');
++
++  return coletas;
+ }
+ 
+ export async function salvarColetas(coletas) {
